@@ -1,4 +1,4 @@
-package com.abhishek.quizmaster.entity;
+package com.abhishek.quizmaster.model;
 
 import jakarta.persistence.*;
 import lombok.Data;
@@ -17,7 +17,7 @@ public class Question {
     private String option4;
     private String rightAnswer;
     @Column(name = "difficulty_level")
-    private String difficultylevel;
+    private String difficultyLevel;
     private String category;
 
 }
